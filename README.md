@@ -1,6 +1,6 @@
 # AsyncTimelineProvider
 
-An async/await-friendly [`TimelineProvider`](https://developer.apple.com/documentation/widgetkit/timelineprovider).
+An incredibly lightweight, async/await-friendly [`TimelineProvider`](https://developer.apple.com/documentation/widgetkit/timelineprovider).
 
 WidgetKit's `TimelineProvider` predates structured concurrency, so every conforming type ends up re-deriving the same bridge:
 
